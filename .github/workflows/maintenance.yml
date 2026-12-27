@@ -53,11 +53,12 @@ jobs:
       - name: Synchronize README performance stats
         run: |
           uv run python -c "
-          from apivitals.storage import compute_vitals_summary, load_catalog
+          import json
+          from pathlib import Path
+          from apivitals.storage import compute_vitals_summary
           from apivitals.models import ServiceStatus
           from apivitals.digest import update_readme_stats
-          import json
-          data = json.load(open('data/status.json'))
+          data = json.loads(Path('data/status.json').read_text(encoding='utf-8'))
           summary = compute_vitals_summary([ServiceStatus.model_validate(s) for s in data.get('services', [])])
           updated = update_readme_stats(summary, 'README.md')
           print('README stats updated:', updated)
