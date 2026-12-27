@@ -1,0 +1,22 @@
+id: melega-space
+name: Melega Space Public Read API
+description: Machine-readable public catalogue of Web3 discovery and platform-status read endpoints from Melega Space.
+category: Finance & Economics
+homepage: https://melega.space/
+documentation: https://melega.space/developers
+auth: none
+https: true
+cors: true
+endpoints:
+  - name: Public Platform Catalogue
+    path: https://melega.space/api/public/platform/catalogue
+    method: GET
+    expected_status: 200
+    expected_content_type: json
+tags:
+  - web3
+  - crypto
+  - catalogue
+  - discovery
+license: Provider terms
+rate_limit: Cacheable up to 300s; daily non-commercial read checks
