@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-27T10:11:52.647694+00:00",
-  "total_apis": 28,
+  "updated_at": "2026-12-28T11:21:10.136461+00:00",
+  "total_apis": 34,
   "categories": [
     "Books & Literature",
     "Developer Tools",
@@ -11,6 +11,7 @@
     "Geocoding & Maps",
     "Government & Open Data",
     "Health & Medicine",
+    "Marketing",
     "Science & Space",
     "Weather & Climate"
   ],
@@ -354,6 +355,34 @@
       "rate_limit": "10,000 requests/day"
     },
     {
+      "id": "typematchup",
+      "name": "TypeMatchup",
+      "description": "Search Pokémon by name or type to retrieve their types, generation, and reference page.",
+      "category": "Entertainment & Media",
+      "homepage": "https://www.typematchup.org/",
+      "documentation": "https://www.typematchup.org/openapi.json",
+      "auth": "none",
+      "https": true,
+      "cors": false,
+      "endpoints": [
+        {
+          "name": "Look up Garchomp",
+          "path": "https://www.typematchup.org/api/agent/search?q=garchomp",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "pokemon",
+        "gaming",
+        "type-matchups"
+      ],
+      "license": "MIT",
+      "rate_limit": "Unspecified"
+    },
+    {
       "id": "binance-ticker",
       "name": "Binance Public Ticker",
       "description": "Public spot market price ticker for top digital assets.",
@@ -380,6 +409,34 @@
       ],
       "license": "Proprietary Public Endpoint",
       "rate_limit": "1200 request weight/minute"
+    },
+    {
+      "id": "bitpont-bridge",
+      "name": "Bitpont Bridge Networks",
+      "description": "Lists networks supported by bridge providers and indicates when provider coverage is partial.",
+      "category": "Finance & Economics",
+      "homepage": "https://www.bitpont.com/bridge/",
+      "documentation": "https://www.bitpont.com/developers/api-reference/",
+      "auth": "none",
+      "https": true,
+      "cors": true,
+      "endpoints": [
+        {
+          "name": "Bridge Networks",
+          "path": "https://www.bitpont.com/api/v1/read/bridge.networks",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "crypto",
+        "cross-chain",
+        "networks"
+      ],
+      "license": "Custom Free Tier",
+      "rate_limit": "30 request units per minute per IP, subject to shared limits"
     },
     {
       "id": "coingecko-public",
@@ -437,6 +494,64 @@
       ],
       "license": "CC0-1.0",
       "rate_limit": "Unrestricted polite use"
+    },
+    {
+      "id": "melega-space",
+      "name": "Melega Space Public Read API",
+      "description": "Machine-readable public catalogue of Web3 discovery and platform-status read endpoints from Melega Space.",
+      "category": "Finance & Economics",
+      "homepage": "https://melega.space/",
+      "documentation": "https://melega.space/developers",
+      "auth": "none",
+      "https": true,
+      "cors": true,
+      "endpoints": [
+        {
+          "name": "Public Platform Catalogue",
+          "path": "https://melega.space/api/public/platform/catalogue",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "web3",
+        "crypto",
+        "catalogue",
+        "discovery"
+      ],
+      "license": "Provider terms",
+      "rate_limit": "Cacheable up to 300s; daily non-commercial read checks"
+    },
+    {
+      "id": "tronixrent",
+      "name": "TronixRent TRON Resource Quotes",
+      "description": "Compares estimated TRX burn with provider-specific Energy and Bandwidth rental quotes for USDT transfers on TRON.",
+      "category": "Finance & Economics",
+      "homepage": "https://tronix.rent/",
+      "documentation": "https://tronix.rent/tron-energy-api",
+      "auth": "none",
+      "https": true,
+      "cors": false,
+      "endpoints": [
+        {
+          "name": "Public resource cost dashboard",
+          "path": "https://tronix.rent/v1/dashboard",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "blockchain",
+        "tron",
+        "usdt",
+        "transaction-fees"
+      ],
+      "license": "Provider terms",
+      "rate_limit": "Unspecified"
     },
     {
       "id": "open-food-facts",
@@ -639,6 +754,34 @@
       "rate_limit": "Polite non-commercial use"
     },
     {
+      "id": "opicalc",
+      "name": "OpiCalc Clinical & Drug API",
+      "description": "Clinical calculator computations, drug reference searches and interaction checks for healthcare software.",
+      "category": "Health & Medicine",
+      "homepage": "https://www.opicalc.com/",
+      "documentation": "https://www.opicalc.com/developers/docs",
+      "auth": "api_key",
+      "https": true,
+      "cors": true,
+      "endpoints": [
+        {
+          "name": "Public health check",
+          "path": "https://www.opicalc.com/api/v1/health",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "clinical",
+        "medicine",
+        "pharmaceuticals"
+      ],
+      "license": "Open / Unknown",
+      "rate_limit": "Developer sandbox 1,000 successful requests per month and 10 requests per minute; clinical endpoints require an API key or bearer token."
+    },
+    {
       "id": "openfda",
       "name": "openFDA Drug Safety & Recalls",
       "description": "Open health data platform providing access to FDA adverse event reports and recalls.",
@@ -666,6 +809,34 @@
       ],
       "license": "CC0-1.0",
       "rate_limit": "240 requests/minute without key"
+    },
+    {
+      "id": "b2b-influencers",
+      "name": "B2B Influencers",
+      "description": "Find topics covered by B2B creators and see the creator count and directory URL for each topic.",
+      "category": "Marketing",
+      "homepage": "https://b2binfluencer.marketing/",
+      "documentation": "https://b2binfluencer.marketing/for-agents/",
+      "auth": "none",
+      "https": true,
+      "cors": true,
+      "endpoints": [
+        {
+          "name": "List topics",
+          "path": "https://b2binfluencer.marketing/api/topics",
+          "method": "GET",
+          "expected_status": 200,
+          "expected_content_type": "json",
+          "headers": {}
+        }
+      ],
+      "tags": [
+        "marketing",
+        "creators",
+        "sponsorships"
+      ],
+      "license": "Unspecified",
+      "rate_limit": "Unspecified"
     },
     {
       "id": "nasa-apod",
