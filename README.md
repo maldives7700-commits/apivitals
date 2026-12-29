@@ -34,7 +34,7 @@ Every single day, automated GitHub Actions runners probe all monitored public AP
 <!-- STATS:START -->
 | Monitored APIs | Global Uptime | Average Latency | P95 Latency | Verified As Of |
 |:---:|:---:|:---:|:---:|:---:|
-| **34** | **88.2%** | **1003.94 ms** | **10020.95 ms** | **2026-12-28** |
+| **34** | **82.4%** | **1368.37 ms** | **10018.75 ms** | **2026-12-29** |
 <!-- STATS:END -->
 
 👉 **[View the Complete Real-time Status Table in STATUS.md](STATUS.md)**
